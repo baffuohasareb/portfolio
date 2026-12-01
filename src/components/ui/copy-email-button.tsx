@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Check, Copy } from "lucide-react";
 
-export function CopyEmail({ email }: { email: string }) {
+export function CopyEmailButton({ email }: { email: string }) {
   const [copied, setCopied] = useState(false);
 
   async function copy() {

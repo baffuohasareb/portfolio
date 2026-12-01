@@ -1,29 +1,36 @@
 import type { Metadata } from "next";
+import { Footer } from "@/components/layout/footer";
+import { site } from "@/content/site";
 import "./globals.css";
 
+const title = `${site.shortName} | ${site.role}`;
+
 export const metadata: Metadata = {
-  title: "Baffuoh | Software Engineer",
-  description:
-    "Software engineer with deep frontend expertise, building web and mobile products with Next.js, React, React Native, and WordPress. Based in Kumasi, Ghana.",
+  metadataBase: new URL(site.url),
+  title,
+  description: `${site.description} Based in ${site.location}.`,
   openGraph: {
-    title: "Baffuoh | Software Engineer",
-    description:
-      "Software engineer with deep frontend expertise, building web and mobile products with Next.js, React, React Native, and WordPress.",
-    url: "https://baffuoh.vercel.app",
+    title,
+    description: site.description,
+    url: site.url,
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Baffuoh | Software Engineer",
-    description:
-      "Software engineer with deep frontend expertise, building web and mobile products with Next.js, React, React Native, and WordPress.",
+    title,
+    description: site.description,
   },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <div className="w-full max-w-2xl mx-auto px-6 py-20">
+          <main>{children}</main>
+          <Footer />
+        </div>
+      </body>
     </html>
   );
 }
