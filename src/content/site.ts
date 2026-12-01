@@ -5,7 +5,7 @@ export const site: SiteConfig = {
   shortName: "Baffuoh",
   role: "Software Engineer",
   location: "Kumasi, Ghana",
-  url: "https://baffuoh.vercel.app",
+  url: "https://baffuohasareb.vercel.app",
   email: "asarebediakobaffuoh@gmail.com",
   description:
     "Software engineer with deep frontend expertise, building web and mobile products with Next.js, React, React Native, and WordPress.",
