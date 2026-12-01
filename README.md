@@ -14,9 +14,9 @@ npm run lint
 src/
 ├── app/                  # Routes only: layout (frame, footer, metadata) and pages
 ├── components/
-│   ├── layout/           # Site-wide chrome rendered by the layout (footer, …)
+│   ├── layout/           # Site-wide chrome rendered by the layout (header, footer)
 │   ├── sections/         # One file per page section (hero, about, experience, …)
-│   ├── ui/               # Reusable building blocks (Section, ExternalLink, Tag, …)
+│   ├── ui/               # Reusable building blocks (Section, Logo, ExternalLink, Tag, …)
 │   └── icons/            # Custom SVG icons not available in lucide-react
 ├── content/              # All copy and data, as typed plain objects
 └── types/                # Shared types for the content layer
@@ -29,3 +29,12 @@ src/
 - **Inline links inside a bullet**: use the `RichText` format, an array of strings and `{ text, href }` objects (see `src/content/experience.ts`).
 - **A new section**: add a component in `src/components/sections/` wrapped in `<Section title="…">`, then place it in `src/app/page.tsx`.
 - **A new page**: add a route under `src/app/`. It inherits the page frame and footer from the layout.
+
+## Brand assets
+
+The logo source lives in `assets/brand/` (`bab-light.png` is the one used). `npm run brand` regenerates everything derived from it:
+
+- `public/brand/mark.png` and `wordmark.png`: transparent cut-outs. The `Logo` component draws the mark as a CSS mask, so it takes the current text colour.
+- `src/app/favicon.ico`, `icon.png`, `apple-icon.png`: browser and home-screen icons.
+
+The social preview image is rendered at build time by `src/app/opengraph-image.tsx` from those cut-outs and `src/content/site.ts`.
