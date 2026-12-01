@@ -29,7 +29,16 @@ export const experience: Experience[] = [
     duration: "Aug 2023 – Aug 2025",
     points: [
       "Led the technology division of an entrepreneurial student network, covering web development and maintenance as well as multimedia production.",
-      "Designed and directed the presentation videos behind the team's 2nd-place finish in 2024 and 1st-place finish in 2025 at the Enactus Ghana National Expo.",
+      [
+        "Designed and directed the ",
+        { text: "presentation videos", href: "https://www.youtube.com/watch?v=-KUhWVlxAho" },
+        " behind the team's ",
+        {
+          text: "2nd-place finish in 2024",
+          href: "https://drive.google.com/file/d/1-zkDrx0xSOvrIf5MCKGWAXvUkBK_DiAE/view",
+        },
+        " and 1st-place finish in 2025 at the Enactus Ghana National Expo.",
+      ],
     ],
   },
   {
