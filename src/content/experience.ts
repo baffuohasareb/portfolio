@@ -42,6 +42,19 @@ export const experience: Experience[] = [
     ],
   },
   {
+    role: "Founder",
+    company: "DripAfrika",
+    duration: "Nov 2024 – Present",
+    points: [
+      "Founded and run a streetwear brand that makes African heritage wearable, bold, and modern, releasing limited-edition drops designed in Ghana.",
+      [
+        "Built and manage the brand's online store, ",
+        { text: "dripafrika.com", href: "https://dripafrika.com" },
+        ".",
+      ],
+    ],
+  },
+  {
     role: "Team Lead",
     company: "Ardort",
     duration: "Sep 2024 – Feb 2026",
