@@ -7,7 +7,13 @@ export type InlineLink = { text: string; href: string };
  */
 export type RichText = string | Array<string | InlineLink>;
 
-export type SocialIcon = "linkedin" | "whatsapp";
+export type NavItem = {
+  label: string;
+  /** Id of the page section the link scrolls to. */
+  id: string;
+};
+
+export type SocialIcon ="linkedin" | "whatsapp";
 
 export type SocialLink = {
   label: string;

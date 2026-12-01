@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/layout/footer";
+import { Header } from "@/components/layout/header";
 import { site } from "@/content/site";
 import "./globals.css";
 
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title,
     description: site.description,
   },
@@ -26,7 +27,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
-        <div className="w-full max-w-2xl mx-auto px-6 py-20">
+        <Header />
+        <div className="w-full max-w-2xl mx-auto px-6 pt-16 pb-20">
           <main>{children}</main>
           <Footer />
         </div>

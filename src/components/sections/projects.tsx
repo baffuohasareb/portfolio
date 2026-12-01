@@ -6,7 +6,7 @@ import { Tag } from "@/components/ui/tag";
 
 export function Projects() {
   return (
-    <Section title="Projects">
+    <Section title="Projects" id="projects">
       <div className="space-y-8">
         {projects.map((project) => (
           <div

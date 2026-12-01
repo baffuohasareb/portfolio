@@ -4,7 +4,7 @@ import { Section } from "@/components/ui/section";
 
 export function About() {
   return (
-    <Section title="About">
+    <Section title="About" id="about">
       <div className="space-y-4 text-foreground/80 leading-relaxed">
         <p>
           I&apos;m a software engineer based in {site.location}. I studied

@@ -4,7 +4,7 @@ import { Section } from "@/components/ui/section";
 
 export function Experience() {
   return (
-    <Section title="Experience">
+    <Section title="Experience" id="experience">
       <div className="space-y-8">
         {experience.map((job) => (
           <div key={`${job.role}-${job.company}`}>
