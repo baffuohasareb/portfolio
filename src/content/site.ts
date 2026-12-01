@@ -17,7 +17,7 @@ export const site: SiteConfig = {
     },
     {
       label: "WhatsApp",
-      href: "https://wa.me/233593718384",
+      href: "https://wa.me/233559927497",
       icon: "whatsapp",
     },
   ],
