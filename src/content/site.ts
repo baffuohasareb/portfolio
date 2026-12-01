@@ -8,7 +8,7 @@ export const site: SiteConfig = {
   url: "https://baffuohasareb.vercel.app",
   email: "asarebediakobaffuoh@gmail.com",
   description:
-    "Software engineer with deep frontend expertise, building web and mobile products with Next.js, React, React Native, and WordPress.",
+    "Software engineer building web and mobile products with Next.js, React, React Native, and WordPress.",
   socials: [
     {
       label: "LinkedIn",
