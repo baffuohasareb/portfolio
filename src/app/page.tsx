@@ -1,4 +1,7 @@
-import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { CopyEmail } from "./copy-email";
+
+const EMAIL = "asarebediakobaffuoh@gmail.com";
 
 function LinkedinIcon({ className }: { className?: string }) {
   return (
@@ -62,6 +65,56 @@ const projects = [
   },
 ];
 
+const inlineLink = "underline hover:text-muted transition-colors";
+
+const experience = [
+  {
+    role: "Frontend Developer",
+    company: "Remotown GmbH",
+    duration: "Sep 2025 – Present",
+    points: [
+      <>
+        Own core frontend development of{" "}
+        <a href="https://ats.aihrly.com" target="_blank" rel="noopener noreferrer" className={inlineLink}>
+          aiHRly
+        </a>
+        , the startup&apos;s flagship AI-powered applicant tracking system,
+        and its{" "}
+        <a href="https://aihrly.com" target="_blank" rel="noopener noreferrer" className={inlineLink}>
+          marketing website
+        </a>
+        .
+      </>,
+    ],
+  },
+  {
+    role: "Mobile Developer",
+    company: "StoreDash",
+    duration: "Jul 2024 – May 2025",
+    points: [
+      "Built an e-commerce mobile app that lets distributors and retailers trade with each other.",
+    ],
+  },
+  {
+    role: "VP Technology & Lead Video Editor",
+    company: "Enactus KNUST",
+    duration: "Aug 2023 – Aug 2025",
+    points: [
+      "Led the technology division of an entrepreneurial student network, covering web development and maintenance as well as multimedia production.",
+      "Designed and directed the presentation videos behind the team's 2nd-place finish in 2024 and 1st-place finish in 2025 at the Enactus Ghana National Expo.",
+    ],
+  },
+  {
+    role: "Team Lead",
+    company: "Ardort",
+    duration: "Sep 2024 – Feb 2026",
+    points: [
+      "Founded and led a tech startup focused on developing African tech talent.",
+      "Ran a webinar for 80+ junior high school students on the evolution of technology and their place in it, and a 31 Days of Code challenge on data structures and algorithms.",
+    ],
+  },
+];
+
 const stack = [
   { category: "Frontend", tools: "Next.js, React, React Native, TypeScript, Tailwind CSS" },
   { category: "Backend", tools: "Supabase, WordPress, WooCommerce" },
@@ -82,6 +135,13 @@ export default function Home() {
           in the frontend. I mostly work with Next.js, React, React Native, and
           WordPress.
         </p>
+        <a
+          href="#contact"
+          className="inline-flex items-center gap-1.5 mt-6 text-sm font-medium text-foreground underline underline-offset-4 decoration-muted hover:decoration-foreground transition-colors"
+        >
+          Get in touch
+          <ArrowDown className="w-3.5 h-3.5" />
+        </a>
       </section>
 
       {/* About */}
@@ -103,6 +163,33 @@ export default function Home() {
             brand. I organize tech communities, have directed award-winning presentation videos, and run a design
             fellowship. But the code comes first.
           </p>
+        </div>
+      </section>
+
+      {/* Experience */}
+      <section className="mb-20">
+        <h2 className="text-sm font-medium text-muted uppercase tracking-widest mb-6">
+          Experience
+        </h2>
+        <div className="space-y-8">
+          {experience.map((job) => (
+            <div key={`${job.role}-${job.company}`}>
+              <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-x-4 mb-2">
+                <h3 className="font-medium">
+                  {job.role}
+                  <span className="text-muted font-normal"> · {job.company}</span>
+                </h3>
+                <span className="text-muted text-sm shrink-0">{job.duration}</span>
+              </div>
+              <ul className="space-y-1.5 text-foreground/70 text-sm leading-relaxed">
+                {job.points.map((point, i) => (
+                  <li key={i} className="pl-4 relative before:content-['–'] before:absolute before:left-0 before:text-muted">
+                    {point}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -167,36 +254,47 @@ export default function Home() {
       </section>
 
       {/* Contact */}
-      <section className="mb-10">
+      <section id="contact" className="mb-10 scroll-mt-10">
         <h2 className="text-sm font-medium text-muted uppercase tracking-widest mb-6">
           Contact
         </h2>
-        <div className="flex gap-6">
-          <a
-            href="mailto:asarebediakobaffuoh@gmail.com"
-            className="text-muted hover:text-foreground transition-colors flex items-center gap-2 text-sm"
-          >
-            <Mail className="w-4 h-4" />
-            Email
-          </a>
-          <a
-            href="https://linkedin.com/in/baffuohasareb"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted hover:text-foreground transition-colors flex items-center gap-2 text-sm"
-          >
-            <LinkedinIcon className="w-4 h-4" />
-            LinkedIn
-          </a>
-          <a
-            href="https://wa.me/233593718384"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted hover:text-foreground transition-colors flex items-center gap-2 text-sm"
-          >
-            <MessageCircle className="w-4 h-4" />
-            WhatsApp
-          </a>
+        <div className="border border-border rounded-lg p-5">
+          <p className="text-foreground/70 text-sm leading-relaxed mb-4">
+            I&apos;m open to software engineering roles and freelance projects.
+            The quickest way to reach me is email.
+          </p>
+          <div className="flex flex-wrap items-center gap-1 -ml-3 mb-4">
+            <a
+              href={`mailto:${EMAIL}`}
+              className="inline-flex items-center gap-2 text-foreground font-medium text-sm rounded-md px-3 py-2 hover:bg-foreground/5 transition-colors"
+            >
+              <Mail className="w-4 h-4" />
+              Get in touch
+            </a>
+            <CopyEmail email={EMAIL} />
+          </div>
+          <div className="flex gap-6 border-t border-border pt-4">
+            <a
+              href="https://linkedin.com/in/baffuohasareb"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted hover:text-foreground transition-colors flex items-center gap-2 text-sm"
+            >
+              <LinkedinIcon className="w-4 h-4" />
+              LinkedIn
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href="https://wa.me/233593718384"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted hover:text-foreground transition-colors flex items-center gap-2 text-sm"
+            >
+              <MessageCircle className="w-4 h-4" />
+              WhatsApp
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
         </div>
       </section>
 
