@@ -1,5 +1,6 @@
 import type { Experience } from "@/types/content";
 
+// Reverse chronological by start date.
 export const experience: Experience[] = [
   {
     role: "Frontend Developer",
@@ -13,6 +14,28 @@ export const experience: Experience[] = [
         { text: "marketing website", href: "https://aihrly.com" },
         ".",
       ],
+    ],
+  },
+  {
+    role: "Founder",
+    company: "DripAfrika",
+    duration: "Nov 2024 – Present",
+    points: [
+      "Founded and run a streetwear brand rooted in African heritage and identity.",
+      [
+        "Built and manage the brand's online store, ",
+        { text: "dripafrika.com", href: "https://dripafrika.com" },
+        ".",
+      ],
+    ],
+  },
+  {
+    role: "Team Lead",
+    company: "Ardort",
+    duration: "Sep 2024 – Feb 2026",
+    points: [
+      "Founded and led a tech startup focused on developing African tech talent.",
+      "Ran a webinar for 80+ junior high school students on the evolution of technology and their place in it, and a 31 Days of Code challenge on data structures and algorithms.",
     ],
   },
   {
@@ -39,28 +62,6 @@ export const experience: Experience[] = [
         },
         " and 1st-place finish in 2025 at the Enactus Ghana National Expo.",
       ],
-    ],
-  },
-  {
-    role: "Founder",
-    company: "DripAfrika",
-    duration: "Nov 2024 – Present",
-    points: [
-      "Founded and run a streetwear brand that makes African heritage wearable, bold, and modern, releasing limited-edition drops designed in Ghana.",
-      [
-        "Built and manage the brand's online store, ",
-        { text: "dripafrika.com", href: "https://dripafrika.com" },
-        ".",
-      ],
-    ],
-  },
-  {
-    role: "Team Lead",
-    company: "Ardort",
-    duration: "Sep 2024 – Feb 2026",
-    points: [
-      "Founded and led a tech startup focused on developing African tech talent.",
-      "Ran a webinar for 80+ junior high school students on the evolution of technology and their place in it, and a 31 Days of Code challenge on data structures and algorithms.",
     ],
   },
 ];
