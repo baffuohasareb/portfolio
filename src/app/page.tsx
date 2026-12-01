@@ -92,16 +92,15 @@ export default function Home() {
         <div className="space-y-4 text-foreground/80 leading-relaxed">
           <p>
             I&apos;m a software engineer based in Kumasi, Ghana. I studied
-            Computer Engineering at KNUST, graduating with First Class Honours.
-            I&apos;ve shipped production code at a startup, built a mobile
+            Computer Engineering at KNUST and graduated with First Class Honours, but that&apos;s not the point.
+            I&apos;ve shipped production code at a couple of startups, built a mobile
             e-commerce app from scratch, and led frontend redesigns that moved
             real business metrics.
           </p>
           <p>
-            Outside of engineering, I run Kraphto, a creative studio handling
-            design, web, and merch customization, and DripAfrika, an African streetwear
-            brand. I&apos;ve organized tech communities at university level,
-            directed award-winning presentation videos, and run a design
+            Outside of engineering, I run <a href="https://kraphto.vercel.app" className="hover:text-muted transition-colors underline">Kraphto</a>, a creative studio handling
+            design, web, and merch customization, and <a href="https://dripafrika.com" className="hover:text-muted transition-colors underline">DripAfrika</a>, an African clothing (streetwear)
+            brand. I organize tech communities, have directed award-winning presentation videos, and run a design
             fellowship. But the code comes first.
           </p>
         </div>
