@@ -4,12 +4,9 @@ export const projects: Project[] = [
   {
     name: "Sika Puduo",
     description:
-      "Personal finance tracker for Android. Track income, expenses, and balances with a clean dark-mode interface designed so onlookers can't easily read your finances in public.",
-    stack: ["React Native", "Expo", "TypeScript"],
-    link: {
-      href: "https://github.com/baffuohasareb/sika-puduo/releases",
-      label: "GitHub Releases",
-    },
+      "A local-first personal finance app for tracking income, expenses, savings, and loans. No accounts, servers, or trackers: your data never leaves the phone, and the PIN and biometric lock are secured by the device's hardware-backed keystore.",
+    stack: ["React Native", "Expo", "TypeScript", "SQLite"],
+    link: { href: "https://sika-puduo.vercel.app", label: "Live site" },
   },
   {
     name: "Genes '26",
@@ -24,6 +21,13 @@ export const projects: Project[] = [
       "Planning poker for agile teams, played at a real poker table. Create a room once and it keeps its settings, so the team just reopens the link each sprint. A passcode protects whoever runs the meeting. Teammates join, vote on story points in real time, and reveal results together.",
     stack: ["Next.js", "Supabase", "TypeScript", "Tailwind CSS"],
     link: { href: "https://show-down.vercel.app", label: "Live app" },
+  },
+  {
+    name: "DripAfrika",
+    description:
+      "The online store for my African streetwear brand. Limited drops sell with size variants and a built-in size chart, live stock counts, and product ratings, while drop sign-ups collect email and WhatsApp contacts ahead of each release.",
+    stack: ["WordPress", "WooCommerce"],
+    link: { href: "https://dripafrika.com", label: "Live site" },
   },
   {
     name: "Kraphto",
