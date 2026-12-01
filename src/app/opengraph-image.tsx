@@ -51,7 +51,7 @@ export default function OpengraphImage() {
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={mark} alt="" width={(MARK.width * 88) / MARK.height} height={88} />
-          <div style={{ fontSize: 26, color: "#737373" }}>{host}</div>
+          <div style={{ fontSize: 26, color: "#858585" }}>{host}</div>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>
@@ -63,7 +63,7 @@ export default function OpengraphImage() {
             height={40}
           />
           <div style={{ fontSize: 44, marginTop: 32, color: "#e5e5e5" }}>{site.role}</div>
-          <div style={{ fontSize: 30, marginTop: 12, color: "#737373" }}>
+          <div style={{ fontSize: 30, marginTop: 12, color: "#858585" }}>
             Building web and mobile products, end to end.
           </div>
         </div>
