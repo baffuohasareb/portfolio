@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { site } from "@/content/site";
@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title,
   description: `${site.description} Based in ${site.location}.`,
   openGraph: {
+    siteName: site.name,
     title,
     description: site.description,
     url: site.url,
@@ -21,6 +22,11 @@ export const metadata: Metadata = {
     title,
     description: site.description,
   },
+};
+
+export const viewport: Viewport = {
+  // Matches --background; used by Discord embeds and mobile browser chrome.
+  themeColor: "#0a0a0a",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
