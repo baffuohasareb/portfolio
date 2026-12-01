@@ -1,7 +1,15 @@
 import { ArrowDown, ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { cacheLife } from "next/cache";
 import { CopyEmail } from "./copy-email";
 
 const EMAIL = "asarebediakobaffuoh@gmail.com";
+
+// Cached so it stays in the static shell; revalidates daily so the year rolls over without a redeploy.
+async function CurrentYear() {
+  "use cache";
+  cacheLife("days");
+  return new Date().getFullYear();
+}
 
 function LinkedinIcon({ className }: { className?: string }) {
   return (
@@ -301,7 +309,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="border-t border-border pt-6 mt-10">
         <p className="text-muted text-xs">
-          &copy; 2026 Baffuoh Asare-Bediako
+          &copy; <CurrentYear /> Baffuoh Asare-Bediako
         </p>
       </footer>
     </main>
